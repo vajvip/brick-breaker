@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Brick Breaker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1 class="game-title">NEON BREAKER</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">SCORE</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">LEVEL</span>
+                    <span class="value" id="level">1</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">LIVES</span>
+                    <span class="value" id="lives">3</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            <div class="game-overlay" id="gameOverlay">
+                <div class="overlay-content">
+                    <h2 id="overlayTitle">NEON BREAKER</h2>
+                    <p id="overlayMessage">Press SPACE to start or use mouse/touch to control paddle</p>
+
+                    <!-- High Scores Display -->
+                    <div id="highScoresSection" class="high-scores-section">
+                        <h3 class="high-scores-title">🏆 HIGH SCORES 🏆</h3>
+                        <div id="highScoresList" class="high-scores-list">
+                            <!-- High scores will be populated here -->
+                        </div>
+                    </div>
+
+                    <!-- Menu Buttons -->
+                    <div class="button-group">
+                        <button id="startButton" class="neon-button">START NEW GAME</button>
+                        <button id="resetScoresButton" class="neon-button secondary">RESET SCORES</button>
+                        <button id="restartButton" class="neon-button" style="display: none;">PLAY AGAIN</button>
+                        <button id="quitButton" class="neon-button secondary" style="display: none;">QUIT TO MENU</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="control-info">
+                <span>🖱️ Mouse / 👆 Touch to move paddle</span>
+                <span>SPACE to pause/resume</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="particles" id="particles"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
