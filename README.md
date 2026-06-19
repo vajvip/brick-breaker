@@ -2,6 +2,8 @@
 
 A modern, visually stunning brick breaker game with neon aesthetics and smooth animations.
 
+🌐 **[在线试玩 / Play Now](https://brbreaker.netlify.app)**
+
 ## ✨ Features
 
 ### Visual Effects
